@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[23169,["/propozice-byzmag-next/_next/static/chunks/04~matv163--..js","/propozice-byzmag-next/_next/static/chunks/0ra8jsl03~lcj.js"],"ViewportBoundary"]
+3:I[23169,["/propozice-byzmag-next/_next/static/chunks/04~matv163--..js","/propozice-byzmag-next/_next/static/chunks/0ra8jsl03~lcj.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BYZMAG — byznys, startupy, lidé a projekty"}],["$","meta","1",{"name":"description","content":"Český magazín o byznysu, startupech, technologiích a trzích. Rubriky Startupy, Tech, Trhy, Lidé a projekty a Právo. Vydává Pozitivní vydavatelská s.r.o., Olomouc."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"--88sT5UnzaiIuPcUi_Ha"}
